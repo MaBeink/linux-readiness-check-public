@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "rules_version": "2026-10-09.1",
+  "rules_version": "2026-12-22.1",
   "rules": [
     {
       "name": "Firefox",
@@ -611,7 +611,7 @@
     },
     {
       "name": "Corsair iCUE",
-      "aliases": ["Corsair iCUE", "iCUE"],
+      "aliases": ["Corsair iCUE", "iCUE", "Corsair iCUE5 Software"],
       "readiness": "yellow",
       "category": "Hardware",
       "reason": "Corsair iCUE ist Windows-orientiert. Grundfunktionen der Hardware können laufen, RGB-, Profil- und Makro-Workflows sind unter Linux eingeschränkt.",
@@ -1457,7 +1457,7 @@
     },
     {
       "name": "Java",
-      "aliases": ["Java 8 Update"],
+      "aliases": ["Java 8 Update", "Eclipse Temurin"],
       "readiness": "green",
       "category": "Development",
       "reason": "Java läuft unter Linux nativ, zum Beispiel mit OpenJDK aus der Paketverwaltung.",
@@ -1719,6 +1719,471 @@
       "reason": "EasyTune gibt es nicht für Linux. Takt und Lüfter lassen sich im BIOS einstellen, Lüfter auch mit CoolerControl.",
       "reason_en": "EasyTune is not available for Linux. Clock speeds and fans can be set in the BIOS, fans also with CoolerControl.",
       "alternatives": ["BIOS/UEFI", "CoolerControl"]
+    },
+    {
+      "name": "GIMP",
+      "aliases": ["GNU Image Manipulation Program"],
+      "readiness": "green",
+      "category": "Creative",
+      "reason": "Native Linux-Version vorhanden",
+      "reason_en": "A native Linux version is available."
+    },
+    {
+      "name": "Kdenlive",
+      "readiness": "green",
+      "category": "Video",
+      "reason": "Native Linux-Version vorhanden",
+      "reason_en": "A native Linux version is available."
+    },
+    {
+      "name": "KiCad",
+      "readiness": "green",
+      "category": "CAD",
+      "reason": "Native Linux-Version vorhanden",
+      "reason_en": "A native Linux version is available."
+    },
+    {
+      "name": "FreeCAD",
+      "readiness": "green",
+      "category": "CAD",
+      "reason": "Native Linux-Version vorhanden",
+      "reason_en": "A native Linux version is available."
+    },
+    {
+      "name": "LibreCAD",
+      "readiness": "green",
+      "category": "CAD",
+      "reason": "Native Linux-Version vorhanden",
+      "reason_en": "A native Linux version is available."
+    },
+    {
+      "name": "OpenShot Video Editor",
+      "aliases": ["OpenShot"],
+      "readiness": "green",
+      "category": "Video",
+      "reason": "Native Linux-Version vorhanden",
+      "reason_en": "A native Linux version is available."
+    },
+    {
+      "name": "Signal",
+      "aliases": ["Signal Desktop"],
+      "readiness": "green",
+      "category": "Communication",
+      "reason": "Signal gibt es nativ für Linux. Den Chatverlauf überträgt die Signal-App beim Einrichten vom Handy.",
+      "reason_en": "Signal is available natively for Linux. The chat history is transferred from the phone during setup."
+    },
+    {
+      "name": "Chromium",
+      "readiness": "green",
+      "category": "Browser",
+      "reason": "Native Linux-Version vorhanden",
+      "reason_en": "A native Linux version is available."
+    },
+    {
+      "name": "LibreWolf",
+      "readiness": "green",
+      "category": "Browser",
+      "reason": "Native Linux-Version vorhanden",
+      "reason_en": "A native Linux version is available."
+    },
+    {
+      "name": "Mullvad Browser",
+      "readiness": "green",
+      "category": "Browser",
+      "reason": "Native Linux-Version vorhanden",
+      "reason_en": "A native Linux version is available."
+    },
+    {
+      "name": "Claws Mail",
+      "readiness": "green",
+      "category": "Communication",
+      "reason": "Native Linux-Version vorhanden",
+      "reason_en": "A native Linux version is available."
+    },
+    {
+      "name": "Betterbird",
+      "readiness": "green",
+      "category": "Communication",
+      "reason": "Betterbird gibt es nativ für Linux. Das Profil lässt sich wie bei Thunderbird übernehmen.",
+      "reason_en": "Betterbird is available natively for Linux. The profile can be carried over just like with Thunderbird."
+    },
+    {
+      "name": "Logseq",
+      "readiness": "green",
+      "category": "Productivity",
+      "reason": "Native Linux-Version vorhanden",
+      "reason_en": "A native Linux version is available."
+    },
+    {
+      "name": "Double Commander",
+      "readiness": "green",
+      "category": "Tools",
+      "reason": "Native Linux-Version vorhanden",
+      "reason_en": "A native Linux version is available."
+    },
+    {
+      "name": "PeaZip",
+      "readiness": "green",
+      "category": "Tools",
+      "reason": "Native Linux-Version vorhanden",
+      "reason_en": "A native Linux version is available."
+    },
+    {
+      "name": "Mixxx",
+      "readiness": "green",
+      "category": "Audio",
+      "reason": "Native Linux-Version vorhanden",
+      "reason_en": "A native Linux version is available."
+    },
+    {
+      "name": "HomeBank",
+      "readiness": "green",
+      "category": "Productivity",
+      "reason": "Native Linux-Version vorhanden",
+      "reason_en": "A native Linux version is available."
+    },
+    {
+      "name": "KMyMoney",
+      "readiness": "green",
+      "category": "Productivity",
+      "reason": "Native Linux-Version vorhanden",
+      "reason_en": "A native Linux version is available."
+    },
+    {
+      "name": "Nmap",
+      "readiness": "green",
+      "category": "Network",
+      "reason": "Native Linux-Version vorhanden",
+      "reason_en": "A native Linux version is available."
+    },
+    {
+      "name": "Wireshark",
+      "readiness": "green",
+      "category": "Network",
+      "reason": "Native Linux-Version vorhanden",
+      "reason_en": "A native Linux version is available."
+    },
+    {
+      "name": "Oracle VirtualBox",
+      "aliases": ["VirtualBox", "Oracle VM VirtualBox"],
+      "readiness": "green",
+      "category": "System",
+      "reason": "VirtualBox gibt es nativ für Linux. Unter Linux ist auch virt-manager mit KVM eine gute Wahl.",
+      "reason_en": "VirtualBox is available natively for Linux. On Linux, virt-manager with KVM is also a good choice.",
+      "alternatives": ["virt-manager", "GNOME Boxes"]
+    },
+    {
+      "name": "NAPS2",
+      "readiness": "green",
+      "category": "Devices",
+      "reason": "NAPS2 gibt es auch für Linux. Ob der Scanner erkannt wird, hängt vom Linux-Treiber des Herstellers ab.",
+      "reason_en": "NAPS2 is also available for Linux. Whether the scanner is detected depends on the manufacturer's Linux driver."
+    },
+    {
+      "name": "FreeFileSync",
+      "readiness": "green",
+      "category": "Backup",
+      "reason": "Native Linux-Version vorhanden",
+      "reason_en": "A native Linux version is available."
+    },
+    {
+      "name": "ONLYOFFICE",
+      "aliases": ["ONLYOFFICE Desktop Editors"],
+      "readiness": "green",
+      "category": "Office",
+      "reason": "Native Linux-Version vorhanden",
+      "reason_en": "A native Linux version is available."
+    },
+    {
+      "name": "OrcaSlicer",
+      "readiness": "green",
+      "category": "3D Printing",
+      "reason": "Native Linux-Version vorhanden",
+      "reason_en": "A native Linux version is available."
+    },
+    {
+      "name": "Sweet Home 3D",
+      "readiness": "green",
+      "category": "CAD",
+      "reason": "Native Linux-Version vorhanden",
+      "reason_en": "A native Linux version is available."
+    },
+    {
+      "name": "FreeTube",
+      "readiness": "green",
+      "category": "Media",
+      "reason": "Native Linux-Version vorhanden",
+      "reason_en": "A native Linux version is available."
+    },
+    {
+      "name": "ocenaudio",
+      "readiness": "green",
+      "category": "Audio",
+      "reason": "Native Linux-Version vorhanden",
+      "reason_en": "A native Linux version is available."
+    },
+    {
+      "name": "GNU Privacy Guard",
+      "aliases": ["GnuPG", "Gpg4win"],
+      "readiness": "green",
+      "category": "Security",
+      "reason": "GnuPG ist unter Linux meist schon installiert. Kleopatra als Oberfläche gibt es ebenfalls für Linux.",
+      "reason_en": "GnuPG is usually already installed on Linux. Kleopatra as a GUI is also available for Linux.",
+      "alternatives": ["Kleopatra"]
+    },
+    {
+      "name": "Ghostscript",
+      "aliases": ["GPL Ghostscript"],
+      "readiness": "green",
+      "category": "Tools",
+      "reason": "Native Linux-Version vorhanden",
+      "reason_en": "A native Linux version is available."
+    },
+    {
+      "name": "OpenOffice",
+      "aliases": ["Apache OpenOffice"],
+      "readiness": "green",
+      "category": "Office",
+      "reason": "OpenOffice gibt es nativ für Linux. Aktiver gepflegt wird LibreOffice, das dieselben Dateien öffnet.",
+      "reason_en": "OpenOffice is available natively for Linux. LibreOffice is more actively maintained and opens the same files.",
+      "alternatives": ["LibreOffice"]
+    },
+    {
+      "name": "Hibiscus",
+      "aliases": ["Jameica"],
+      "readiness": "green",
+      "category": "Productivity",
+      "reason": "Jameica und Hibiscus sind Java-Programme und laufen auch unter Linux.",
+      "reason_en": "Jameica and Hibiscus are Java programs and also run on Linux."
+    },
+    {
+      "name": "Webex",
+      "aliases": ["Cisco Webex Meetings"],
+      "readiness": "green",
+      "category": "Communication",
+      "reason": "Cisco bietet eine offizielle Webex-App für Linux an, offiziell für Ubuntu und Red Hat. Alternativ läuft Webex im Browser.",
+      "reason_en": "Cisco offers an official Webex app for Linux, officially for Ubuntu and Red Hat. Webex also runs in the browser."
+    },
+    {
+      "name": "Proton VPN",
+      "readiness": "green",
+      "category": "Network",
+      "reason": "Proton VPN hat eine offizielle Linux-App.",
+      "reason_en": "Proton VPN has an official Linux app."
+    },
+    {
+      "name": ".NET SDK",
+      "aliases": ["Microsoft .NET SDK"],
+      "readiness": "green",
+      "category": "Development",
+      "reason": "Das .NET SDK gibt es für Linux, viele Distributionen haben es in den Paketquellen. Windows-Oberflächen wie WPF oder WinForms laufen aber nicht.",
+      "reason_en": "The .NET SDK is available for Linux, and many distributions ship it in their package sources. Windows UIs such as WPF or WinForms do not run, though."
+    },
+    {
+      "name": "Microsoft Teams",
+      "aliases": ["Microsoft Teams classic", "Teams classic"],
+      "readiness": "yellow",
+      "category": "Communication",
+      "reason": "Microsoft hat die Linux-App eingestellt. Teams läuft im Browser oder als installierbare Web-App in Edge oder Chrome.",
+      "reason_en": "Microsoft discontinued the Linux app. Teams runs in the browser or as an installable web app in Edge or Chrome.",
+      "alternatives": ["Teams im Browser", "Teams for Linux"],
+      "alternatives_en": ["Teams in the browser", "Teams for Linux"]
+    },
+    {
+      "name": "KeePass Password Safe",
+      "aliases": ["KeePass"],
+      "readiness": "yellow",
+      "category": "Security",
+      "reason": "KeePass ist für Windows gebaut. KeePassXC öffnet dieselbe .kdbx-Datenbank direkt.",
+      "reason_en": "KeePass is built for Windows. KeePassXC opens the same .kdbx database directly.",
+      "alternatives": ["KeePassXC"]
+    },
+    {
+      "name": "Paint.NET",
+      "readiness": "yellow",
+      "category": "Creative",
+      "reason": "Paint.NET gibt es nicht für Linux. Pinta ist ähnlich aufgebaut, für mehr Funktionen GIMP oder Krita.",
+      "reason_en": "Paint.NET is not available for Linux. Pinta is laid out similarly; GIMP or Krita offer more features.",
+      "alternatives": ["Pinta", "GIMP", "Krita"]
+    },
+    {
+      "name": "MusicBee",
+      "readiness": "yellow",
+      "category": "Media",
+      "reason": "MusicBee gibt es nicht für Linux. Strawberry oder Rhythmbox verwalten auch große Musiksammlungen.",
+      "reason_en": "MusicBee is not available for Linux. Strawberry or Rhythmbox also manage large music libraries.",
+      "alternatives": ["Strawberry", "Rhythmbox"]
+    },
+    {
+      "name": "Greenshot",
+      "readiness": "yellow",
+      "category": "Tools",
+      "reason": "Greenshot gibt es nicht für Linux. Flameshot und die Bildschirmfoto-Werkzeuge der Desktops können dasselbe.",
+      "reason_en": "Greenshot is not available for Linux. Flameshot and the desktops' screenshot tools do the same.",
+      "alternatives": ["Flameshot", "Spectacle"]
+    },
+    {
+      "name": "FastStone Image Viewer",
+      "readiness": "yellow",
+      "category": "Media",
+      "reason": "FastStone gibt es nicht für Linux. Gute Bildbetrachter gibt es nativ.",
+      "reason_en": "FastStone is not available for Linux. There are good native image viewers.",
+      "alternatives": ["gThumb", "Gwenview", "XnView MP", "nomacs"]
+    },
+    {
+      "name": "HxD Hex Editor",
+      "aliases": ["HxD"],
+      "readiness": "yellow",
+      "category": "Development",
+      "reason": "HxD gibt es nicht für Linux. Hex-Editoren wie GHex oder Okteta gibt es nativ.",
+      "reason_en": "HxD is not available for Linux. Hex editors such as GHex or Okteta are available natively.",
+      "alternatives": ["GHex", "Okteta"]
+    },
+    {
+      "name": "AutoHotkey",
+      "readiness": "yellow",
+      "category": "Tools",
+      "reason": "AutoHotkey gibt es nicht für Linux. Für Tastenkürzel und Makros gibt es AutoKey, unter Wayland eher keyd oder die Tastenkürzel des Desktops.",
+      "reason_en": "AutoHotkey is not available for Linux. AutoKey covers hotkeys and macros; on Wayland, keyd or the desktop's own shortcuts work better.",
+      "alternatives": ["AutoKey", "keyd"]
+    },
+    {
+      "name": "Cheat Engine",
+      "readiness": "yellow",
+      "category": "Gaming",
+      "reason": "Cheat Engine gibt es nicht für Linux. PINCE und GameConqueror suchen ebenfalls Werte im Speicher laufender Spiele.",
+      "reason_en": "Cheat Engine is not available for Linux. PINCE and GameConqueror also search values in the memory of running games.",
+      "alternatives": ["PINCE", "GameConqueror"]
+    },
+    {
+      "name": "Foxit PDF Reader",
+      "aliases": ["Foxit Reader"],
+      "readiness": "yellow",
+      "category": "PDF",
+      "reason": "Foxit bietet keine aktuelle Linux-Version mehr an. Okular oder der PDF-Betrachter des Desktops ersetzen den Reader.",
+      "reason_en": "Foxit no longer offers a current Linux version. Okular or the desktop's PDF viewer replace the reader.",
+      "alternatives": ["Okular", "Papers"]
+    },
+    {
+      "name": "CCleaner",
+      "readiness": "yellow",
+      "category": "System",
+      "reason": "CCleaner gibt es nicht für Linux. BleachBit räumt Caches und temporäre Dateien auf.",
+      "reason_en": "CCleaner is not available for Linux. BleachBit cleans up caches and temporary files.",
+      "alternatives": ["BleachBit"]
+    },
+    {
+      "name": "CCleaner Browser",
+      "readiness": "yellow",
+      "category": "Browser",
+      "reason": "CCleaner Browser gibt es nicht für Linux. Er basiert auf Chromium, und Chromium-Browser wie Chromium, Brave oder Vivaldi gibt es nativ.",
+      "reason_en": "CCleaner Browser is not available for Linux. It is based on Chromium, and Chromium browsers such as Chromium, Brave or Vivaldi are available natively.",
+      "alternatives": ["Chromium", "Brave", "Vivaldi"]
+    },
+    {
+      "name": "Revo Uninstaller",
+      "readiness": "green",
+      "category": "System",
+      "reason": "Unter Linux nicht nötig. Programme werden über die Paketverwaltung oder das Software-Center vollständig entfernt.",
+      "reason_en": "Not needed on Linux. Programs are removed completely via the package manager or the software center.",
+      "alternatives": ["Paketverwaltung", "Software-Center"],
+      "alternatives_en": ["package manager", "software center"]
+    },
+    {
+      "name": "Macrium Reflect",
+      "readiness": "yellow",
+      "category": "Backup",
+      "reason": "Macrium Reflect gibt es nicht für Linux. Für Systemsicherungen gibt es Timeshift, für Abbilder ganzer Festplatten Rescuezilla.",
+      "reason_en": "Macrium Reflect is not available for Linux. Timeshift covers system backups, Rescuezilla images whole drives.",
+      "alternatives": ["Timeshift", "Rescuezilla"]
+    },
+    {
+      "name": "Ashampoo Backup",
+      "readiness": "yellow",
+      "category": "Backup",
+      "reason": "Ashampoo Backup gibt es nicht für Linux. Déjà Dup sichert persönliche Dateien, Timeshift das System.",
+      "reason_en": "Ashampoo Backup is not available for Linux. Déjà Dup backs up personal files, Timeshift the system.",
+      "alternatives": ["Déjà Dup", "Timeshift"]
+    },
+    {
+      "name": "HWMonitor",
+      "aliases": ["CPUID HWMonitor"],
+      "readiness": "yellow",
+      "category": "Monitoring",
+      "reason": "HWMonitor gibt es nicht für Linux. Temperaturen und Spannungen zeigen Psensor oder lm-sensors.",
+      "reason_en": "HWMonitor is not available for Linux. Psensor or lm-sensors show temperatures and voltages.",
+      "alternatives": ["Psensor", "lm-sensors"]
+    },
+    {
+      "name": "GPU-Z",
+      "aliases": ["TechPowerUp GPU-Z"],
+      "readiness": "yellow",
+      "category": "Monitoring",
+      "reason": "GPU-Z gibt es nicht für Linux. Daten zur Grafikkarte zeigen LACT oder CoreCtrl, bei NVIDIA auch nvidia-settings.",
+      "reason_en": "GPU-Z is not available for Linux. LACT or CoreCtrl show graphics card data, for NVIDIA also nvidia-settings.",
+      "alternatives": ["LACT", "CoreCtrl", "nvidia-settings"]
+    },
+    {
+      "name": "Samsung Magician",
+      "readiness": "yellow",
+      "category": "Storage",
+      "reason": "Samsung Magician gibt es nicht für Linux. Den Zustand der SSD zeigen GNOME Disks oder smartctl. Firmware-Updates bietet Samsung als bootfähiges ISO an.",
+      "reason_en": "Samsung Magician is not available for Linux. GNOME Disks or smartctl show the SSD's health. Samsung offers firmware updates as a bootable ISO.",
+      "alternatives": ["GNOME Disks", "smartctl"]
+    },
+    {
+      "name": "WISO Steuer",
+      "readiness": "yellow",
+      "category": "Office",
+      "reason": "Die Desktop-Version gibt es nur für Windows und macOS. WISO Steuer läuft aber auch im Browser, ebenso ELSTER.",
+      "reason_en": "The desktop version is only available for Windows and macOS. WISO Steuer also runs in the browser, as does ELSTER.",
+      "alternatives": ["WISO Steuer im Browser", "ELSTER"],
+      "alternatives_en": ["WISO Steuer in the browser", "ELSTER"]
+    },
+    {
+      "name": "cyberJack",
+      "aliases": ["cyberJack Base Components", "REINER SCT cyberJack"],
+      "readiness": "yellow",
+      "category": "Devices",
+      "reason": "Für cyberJack-Kartenleser gibt es Linux-Treiber (pcsc-cyberjack), viele Distributionen haben sie in den Paketquellen. Die Banking-Software muss den Leser ebenfalls unterstützen.",
+      "reason_en": "Linux drivers exist for cyberJack card readers (pcsc-cyberjack), and many distributions ship them. The banking software must support the reader too.",
+      "alternatives": ["pcsc-cyberjack", "Hibiscus"]
+    },
+    {
+      "name": "Avast Free Antivirus",
+      "aliases": ["Avast Antivirus", "Avast Premium Security"],
+      "readiness": "yellow",
+      "category": "Security",
+      "reason": "Für private PCs gibt es keine Linux-Version. Unter Linux schützen vor allem Updates und Software aus den Paketquellen. Dateien prüfen kann ClamAV, mit Oberfläche über ClamTk.",
+      "reason_en": "There is no Linux version for home PCs. On Linux, updates and software from the package sources do most of the protecting. ClamAV can scan files, with a GUI via ClamTk.",
+      "alternatives": ["ClamAV", "ClamTk"]
+    },
+    {
+      "name": "Avira Security",
+      "aliases": ["Avira Free Security", "Avira Antivirus"],
+      "readiness": "yellow",
+      "category": "Security",
+      "reason": "Für private PCs gibt es keine Linux-Version. Unter Linux schützen vor allem Updates und Software aus den Paketquellen. Dateien prüfen kann ClamAV, mit Oberfläche über ClamTk.",
+      "reason_en": "There is no Linux version for home PCs. On Linux, updates and software from the package sources do most of the protecting. ClamAV can scan files, with a GUI via ClamTk.",
+      "alternatives": ["ClamAV", "ClamTk"]
+    },
+    {
+      "name": "G DATA Antivirus",
+      "aliases": ["G DATA Total Security", "G DATA Internet Security"],
+      "readiness": "yellow",
+      "category": "Security",
+      "reason": "Für private PCs gibt es keine Linux-Version. Unter Linux schützen vor allem Updates und Software aus den Paketquellen. Dateien prüfen kann ClamAV, mit Oberfläche über ClamTk.",
+      "reason_en": "There is no Linux version for home PCs. On Linux, updates and software from the package sources do most of the protecting. ClamAV can scan files, with a GUI via ClamTk.",
+      "alternatives": ["ClamAV", "ClamTk"]
+    },
+    {
+      "name": "Amazon Music",
+      "readiness": "yellow",
+      "category": "Media",
+      "reason": "Es gibt keine Linux-App. Amazon Music läuft im Browser.",
+      "reason_en": "There is no Linux app. Amazon Music runs in the browser.",
+      "alternatives": ["Amazon Music im Browser"],
+      "alternatives_en": ["Amazon Music in the browser"]
     }
   ]
 }
